@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+/* Lets Tailwind apply dark: styles whenever the <html> tag has the "dark" class */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* =====================================================================
+   ALL COLORS IN ONE PLACE
+   Edit any hex value below to restyle the entire site automatically.
+   ===================================================================== */
+
+/* LIGHT MODE COLORS */
+:root {
+  --bg: #FFF8F5;                 /* Page background */
+  --surface: #FFFFFF;            /* Cards and raised sections */
+  --surface-subtle: #FBEFF3;     /* Soft section bands, chips, and tags */
+  --surface-glass: rgba(255, 248, 245, 0.85); /* Sticky header backdrop */
+  --border: #EEDCE4;             /* Subtle borders and dividers */
+
+  --text: #2A1423;               /* Main readable text */
+  --text-muted: #6B5262;         /* Softer secondary text */
+
+  --primary: #BE185D;            /* Main color: buttons, links, highlights */
+  --primary-hover: #9D174D;      /* Slightly darker main color on hover */
+  --primary-contrast: #FFFFFF;   /* Text color placed on top of main buttons */
+  --primary-soft: rgba(190, 24, 93, 0.10);
+
+  --secondary: #B45309;          /* Second color: small highlights, tags, hover */
+  --secondary-soft: rgba(180, 83, 9, 0.11);
+
+  /* Hover glow (gold in light mode) */
+  --glow-strong: rgba(180, 83, 9, 0.28);
+  --glow-soft: rgba(180, 83, 9, 0.16);
+  --hero-dot: rgba(190, 24, 93, 0.16);
+  --selection-bg: rgba(190, 24, 93, 0.18);
+}
+
+/* DARK MODE COLORS */
+.dark {
+  --bg: #160A14;                 /* Page background */
+  --surface: #201020;            /* Cards and raised sections */
+  --surface-subtle: #2A1629;     /* Soft section bands, chips, and tags */
+  --surface-glass: rgba(22, 10, 20, 0.85); /* Sticky header backdrop */
+  --border: #381F36;             /* Subtle borders and dividers */
+
+  --text: #FBF1F5;               /* Main readable text */
+  --text-muted: #C4A9B8;         /* Softer secondary text */
+
+  --primary: #EC4899;            /* Main color: buttons, links, highlights */
+  --primary-hover: #F472B6;      /* Slightly brighter main color on hover */
+  --primary-contrast: #160A14;   /* Dark text on bright pink buttons for readability */
+  --primary-soft: rgba(236, 72, 153, 0.14);
+
+  --secondary: #FBBF24;          /* Second color: small highlights, tags, hover */
+  --secondary-soft: rgba(251, 191, 36, 0.14);
+
+  /* Hover glow (pink in dark mode) */
+  --glow-strong: rgba(236, 72, 153, 0.34);
+  --glow-soft: rgba(236, 72, 153, 0.20);
+  --hero-dot: rgba(236, 72, 153, 0.18);
+  --selection-bg: rgba(236, 72, 153, 0.28);
+}
+
+/* Expose our CSS variables as Tailwind color classes (e.g. bg-bg, text-primary) */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-glass: var(--surface-glass);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-contrast: var(--primary-contrast);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-soft: var(--secondary-soft);
+}
+
+/* Smooth scrolling when clicking menu or button links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Base colors for light and dark mode */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Subtle dot-grid backdrop behind the Hero section */
+.hero-grid {
+  background-image: radial-gradient(var(--hero-dot) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+/* Soft glow when hovering cards (gold in light mode, pink in dark mode) */
+.glow-card {
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.glow-card:hover {
+  border-color: var(--secondary);
+  box-shadow: 0 12px 28px -8px var(--glow-soft), 0 0 18px -4px var(--glow-soft);
+}
+
+.dark .glow-card:hover {
+  border-color: var(--primary);
+  box-shadow: 0 12px 30px -8px var(--glow-soft), 0 0 22px -4px var(--glow-soft);
+}
+
+/* Soft glow when hovering buttons (gold in light mode, pink in dark mode) */
+.glow-btn {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+.glow-btn:hover {
+  box-shadow: 0 0 20px -2px var(--glow-strong), 0 8px 18px -8px var(--glow-soft);
+}
+
+/* Six slightly different pink + gold banner gradients for project cards */
+.banner-pink-gold-1 {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--primary) 22%, transparent),
+    color-mix(in srgb, var(--secondary) 16%, transparent) 60%,
+    color-mix(in srgb, var(--primary) 10%, transparent)
+  );
+}
+
+.banner-pink-gold-2 {
+  background: linear-gradient(
+    120deg,
+    color-mix(in srgb, var(--secondary) 22%, transparent),
+    color-mix(in srgb, var(--primary) 16%, transparent) 65%,
+    color-mix(in srgb, var(--secondary) 12%, transparent)
+  );
+}
+
+.banner-pink-gold-3 {
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--primary) 18%, transparent),
+    color-mix(in srgb, var(--secondary) 22%, transparent)
+  );
+}
+
+.banner-pink-gold-4 {
+  background:
+    radial-gradient(circle at 18% 25%, color-mix(in srgb, var(--primary) 26%, transparent), transparent 60%),
+    radial-gradient(circle at 82% 78%, color-mix(in srgb, var(--secondary) 24%, transparent), transparent 60%),
+    var(--surface-subtle);
+}
+
+.banner-pink-gold-5 {
+  background:
+    radial-gradient(circle at 80% 20%, color-mix(in srgb, var(--primary) 24%, transparent), transparent 58%),
+    radial-gradient(circle at 20% 80%, color-mix(in srgb, var(--secondary) 26%, transparent), transparent 58%),
+    var(--surface-subtle);
+}
+
+.banner-pink-gold-6 {
+  background: linear-gradient(
+    160deg,
+    color-mix(in srgb, var(--secondary) 20%, transparent),
+    color-mix(in srgb, var(--primary) 22%, transparent)
+  );
+}
+
+/* Better highlight color when selecting text */
+::selection {
+  background-color: var(--selection-bg);
+}
