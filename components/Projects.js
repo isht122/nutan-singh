@@ -33,7 +33,7 @@ export default function Projects() {
                 transition={{ type: "spring", stiffness: 280, damping: 20 }}
                 className="glow-card group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-surface shadow-sm"
               >
-                {/* Soft pink + gold gradient header for each project */}
+                {/* Soft teal + orchid gradient header for each project */}
                 <div
                   className={`relative flex h-36 items-center justify-center ${project.accent}`}
                 >

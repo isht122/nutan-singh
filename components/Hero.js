@@ -13,9 +13,9 @@ export default function Hero() {
       {/* Soft dotted grid background */}
       <div className="hero-grid pointer-events-none absolute inset-0 opacity-65 [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_78%)]" />
 
-      {/* Gentle pink & gold glow blobs for modern visual depth */}
-      <div className="pointer-events-none absolute -top-24 left-1/2 h-80 w-80 -translate-x-1/2 rounded-full bg-primary/15 blur-3xl" />
-      <div className="pointer-events-none absolute top-28 right-10 h-60 w-60 rounded-full bg-secondary/15 blur-3xl" />
+      {/* Gentle teal & orchid glow blobs for calm visual depth */}
+      <div className="pointer-events-none absolute -top-24 left-1/2 h-80 w-80 -translate-x-1/2 rounded-full bg-primary/10 blur-3xl" />
+      <div className="pointer-events-none absolute top-28 right-10 h-60 w-60 rounded-full bg-secondary/10 blur-3xl" />
 
       <div className="relative mx-auto max-w-4xl px-5 text-center sm:px-8">
         {/* Status badge */}

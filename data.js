@@ -108,8 +108,8 @@ export const siteData = {
           "A warm online art gallery showcasing original artworks with clean browsing and easy curation.",
         tags: ["Next.js", "Tailwind CSS", "Vercel"],
         icon: "palette",
-        // Soft pink + gold theme for the project card banner (colors live in app/globals.css)
-        accent: "banner-pink-gold-1",
+        // Soft teal + orchid theme for the project card banner (colors live in app/globals.css)
+        accent: "banner-teal-orchid-1",
         iconColor: "text-primary",
         liveUrl: "https://renuka-3hux.vercel.app",
         githubUrl: "https://github.com/isht122/mishty",
@@ -120,8 +120,8 @@ export const siteData = {
           "Write down your mistakes by subject, then review them again after days or months, until you stop repeating them.",
         tags: ["Next.js", "Tailwind CSS", "Vercel"],
         icon: "notebook",
-        // Soft pink + gold theme for the project card banner (colors live in app/globals.css)
-        accent: "banner-pink-gold-2",
+        // Soft teal + orchid theme for the project card banner (colors live in app/globals.css)
+        accent: "banner-teal-orchid-2",
         iconColor: "text-secondary",
         liveUrl: "https://mistake-tracker-gold.vercel.app",
         githubUrl: "https://github.com/isht122/mistake-tracker",
@@ -132,7 +132,7 @@ export const siteData = {
           "A React news app that shows live headlines in seven categories, with each story as a card with a picture, headline, summary and source. Watch the demo video to see it working.",
         tags: ["React", "JavaScript", "News API"],
         icon: "newspaper",
-        accent: "banner-pink-gold-3",
+        accent: "banner-teal-orchid-3",
         iconColor: "text-primary",
         liveUrl: "https://www.youtube.com/watch?v=Xf-WFe6BliQ",
         githubUrl: "https://github.com/isht122/newsapp",
@@ -143,7 +143,7 @@ export const siteData = {
           "A simple guided builder to craft clean, ATS-friendly resumes and export them in minutes.",
         tags: ["Next.js", "React", "AI Builders"],
         icon: "file",
-        accent: "banner-pink-gold-4",
+        accent: "banner-teal-orchid-4",
         iconColor: "text-secondary",
         liveUrl: "https://resume-sepia-theta.vercel.app",
         githubUrl: "https://github.com/isht122/resume",
@@ -154,8 +154,8 @@ export const siteData = {
           "A full-stack notes app where users sign up, log in, and keep their own private notes safely stored in the cloud.",
         tags: ["React", "Node.js", "Express", "MongoDB Atlas"],
         icon: "notebook",
-        // Soft pink + gold theme for the project card banner (colors live in app/globals.css)
-        accent: "banner-pink-gold-5",
+        // Soft teal + orchid theme for the project card banner (colors live in app/globals.css)
+        accent: "banner-teal-orchid-5",
         iconColor: "text-primary",
         liveUrl: "https://inotebook-two-wine.vercel.app",
         githubUrl: "https://github.com/isht122/inotebook",
@@ -165,7 +165,7 @@ export const siteData = {
         description: "A simple tool that counts words and characters as you type, changes letter case, and lets you upload a text file to analyze.",
         tags: ["React", "Tailwind CSS", "Vercel"],
         icon: "type",
-        accent: "banner-pink-gold-6",
+        accent: "banner-teal-orchid-6",
         iconColor: "text-secondary",
         liveUrl: "https://isht122.github.io/Text-Counter",
         githubUrl: "https://github.com/isht122/Text-Counter",
@@ -176,9 +176,9 @@ export const siteData = {
     "A mobile app that counts your steps all day and shows the distance walked and calories burned. Set a daily step goal, reset anytime, and see your last 7 days of history.",
   tags: ["Expo", "React Native", "JavaScript"],
   icon: "footprints",
-  // Soft color theme for the project card banner
-  accent: "from-pink-500/20 via-rose-400/15 to-amber-400/20 dark:from-pink-500/25 dark:via-rose-400/10 dark:to-amber-400/20",
-  iconColor: "text-pink-600 dark:text-pink-300",
+  // Soft teal + orchid theme for the project card banner (colors live in app/globals.css)
+  accent: "banner-teal-orchid-7",
+  iconColor: "text-primary",
   githubUrl: "https://github.com/isht122/StepCounter",
 },
 

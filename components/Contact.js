@@ -28,7 +28,7 @@ export default function Contact() {
         <Reveal>
           <div className="glow-card relative overflow-hidden rounded-3xl border border-border bg-surface p-8 text-center shadow-sm sm:p-14">
             {/* Soft decorative background glow */}
-            <div className="pointer-events-none absolute -top-24 left-1/2 h-56 w-80 -translate-x-1/2 rounded-full bg-secondary/15 blur-3xl dark:bg-primary/15" />
+            <div className="pointer-events-none absolute -top-24 left-1/2 h-56 w-80 -translate-x-1/2 rounded-full bg-secondary/10 blur-3xl dark:bg-primary/10" />
 
             <div className="relative">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
