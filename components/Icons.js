@@ -199,6 +199,14 @@ export function Icon({ name, className = "w-5 h-5" }) {
         </svg>
       );
 
+    case "certificate":
+      return (
+        <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="9" r="5" />
+          <path d="M9.5 13.5 8 21l4-2 4 2-1.5-7.5" />
+        </svg>
+      );
+
     default:
       return (
         <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">

@@ -16,6 +16,7 @@ export const siteData = {
     { label: "About", href: "#about" },
     { label: "Skills", href: "#skills" },
     { label: "Projects", href: "#projects" },
+    { label: "Certificates", href: "#certificates" },
     { label: "Contact", href: "#contact" },
   ],
 
@@ -50,18 +51,24 @@ export const siteData = {
     // Short, friendly paragraphs — add or remove lines as you like
     paragraphs: [
       "I'm Nutan Singh, an independent developer who loves turning everyday ideas into simple, reliable web applications.",
-      "Before stepping into software, I spent 17 years as a teacher. That experience taught me how to explain complex things clearly, listen carefully to what people actually need, and build things that are genuinely easy to use.",
+      "With an M.Sc in Zoology, I spent 17 years as a science teacher. That experience taught me how to explain complex things clearly, listen carefully to what people actually need, and build things that are genuinely easy to use.",
       "Today, I combine React, Next.js, Supabase, Vercel, and modern AI app builders to go from a rough sketch to a live, deployed product quickly and thoughtfully.",
+      "I keep learning through hands-on projects and certifications in Python, digital marketing and AI. I am now looking for a remote internship where I can grow with a team, share ideas openly, and help ship real products.",
     ],
     // Three small highlight cards beside the story
     highlights: [
+      {
+        value: "M.Sc",
+        label: "Zoology",
+        detail: "A science background with a curious, careful mindset",
+      },
       {
         value: "17+",
         label: "Years Teaching",
         detail: "Clarity, patience, and user-first thinking",
       },
       {
-        value: "5+",
+        value: "8s+",
         label: "Web Apps Built",
         detail: "Practical tools designed for real people",
       },
@@ -108,6 +115,7 @@ export const siteData = {
           "A warm online art gallery showcasing original artworks with clean browsing and easy curation.",
         tags: ["Next.js", "Tailwind CSS", "Vercel"],
         icon: "palette",
+        preview: "/preview/renuka.png",
         // Soft teal + orchid theme for the project card banner (colors live in app/globals.css)
         accent: "banner-teal-orchid-1",
         iconColor: "text-primary",
@@ -120,6 +128,7 @@ export const siteData = {
           "Write down your mistakes by subject, then review them again after days or months, until you stop repeating them.",
         tags: ["Next.js", "Tailwind CSS", "Vercel"],
         icon: "notebook",
+        preview: "/preview/mistake-tracker.png",
         // Soft teal + orchid theme for the project card banner (colors live in app/globals.css)
         accent: "banner-teal-orchid-2",
         iconColor: "text-secondary",
@@ -132,6 +141,7 @@ export const siteData = {
           "A React news app that shows live headlines in seven categories, with each story as a card with a picture, headline, summary and source. Watch the demo video to see it working.",
         tags: ["React", "JavaScript", "News API"],
         icon: "newspaper",
+        preview: "/preview/news-adda.png",
         accent: "banner-teal-orchid-3",
         iconColor: "text-primary",
         liveUrl: "https://www.youtube.com/watch?v=Xf-WFe6BliQ",
@@ -143,6 +153,7 @@ export const siteData = {
           "A simple guided builder to craft clean, ATS-friendly resumes and export them in minutes.",
         tags: ["Next.js", "React", "AI Builders"],
         icon: "file",
+        preview: "/preview/resume-builder.png",
         accent: "banner-teal-orchid-4",
         iconColor: "text-secondary",
         liveUrl: "https://resume-sepia-theta.vercel.app",
@@ -154,6 +165,7 @@ export const siteData = {
           "A full-stack notes app where users sign up, log in, and keep their own private notes safely stored in the cloud.",
         tags: ["React", "Node.js", "Express", "MongoDB Atlas"],
         icon: "notebook",
+        preview: "/preview/inotebook.png",
         // Soft teal + orchid theme for the project card banner (colors live in app/globals.css)
         accent: "banner-teal-orchid-5",
         iconColor: "text-primary",
@@ -165,22 +177,44 @@ export const siteData = {
         description: "A simple tool that counts words and characters as you type, changes letter case, and lets you upload a text file to analyze.",
         tags: ["React", "Tailwind CSS", "Vercel"],
         icon: "type",
+        preview: "/preview/text-counter.png",
         accent: "banner-teal-orchid-6",
         iconColor: "text-secondary",
         liveUrl: "https://isht122.github.io/Text-Counter",
         githubUrl: "https://github.com/isht122/Text-Counter",
       },
       {
-  title: "Step Counter",
-  description:
-    "A mobile app that counts your steps all day and shows the distance walked and calories burned. Set a daily step goal, reset anytime, and see your last 7 days of history.",
-  tags: ["Expo", "React Native", "JavaScript"],
-  icon: "footprints",
-  // Soft teal + orchid theme for the project card banner (colors live in app/globals.css)
-  accent: "banner-teal-orchid-7",
-  iconColor: "text-primary",
-  githubUrl: "https://github.com/isht122/StepCounter",
-},
+        title: "Step Counter",
+        description:
+          "A mobile app that counts your steps all day and shows the distance walked and calories burned. Set a daily step goal, reset anytime, and see your last 7 days of history.",
+        tags: ["Expo", "React Native", "JavaScript"],
+        icon: "footprints",
+        preview: "/preview/step-counter.png",
+        // Soft teal + orchid theme for the project card banner (colors live in app/globals.css)
+        accent: "banner-teal-orchid-7",
+        iconColor: "text-primary",
+        githubUrl: "https://github.com/isht122/StepCounter",
+      },
+      {
+        title: "Automated Testing & Certification Pipeline",
+        description:
+          "An automated test workflow: answers come in through Google Forms, are graded in Google Sheets, and Zapier triggers a certificate for eligible participants.",
+        tags: ["Google Forms", "Google Sheets", "Zapier"],
+        icon: "notebook",
+        preview: "/previews/testing-pipeline.png",
+        accent: "from-teal-500/20 via-purple-400/15 to-fuchsia-500/20 dark:from-teal-500/25 dark:via-purple-400/10 dark:to-fuchsia-500/20",
+        iconColor: "text-teal-600 dark:text-teal-300",
+      },
+      {
+        title: "AI Customer Support Workflow",
+        description:
+          "An n8n workflow that answers customer questions for Renuka's Art Collection by matching them against a business knowledge base.",
+        tags: ["n8n", "AI", "Knowledge Base"],
+        icon: "notebook",
+        preview: "/previews/ai-support-workflow.png",
+        accent: "from-purple-500/20 via-teal-400/15 to-cyan-500/20 dark:from-purple-500/25 dark:via-teal-400/10 dark:to-cyan-500/20",
+        iconColor: "text-purple-600 dark:text-purple-300",
+      },
 
     ],
   },
@@ -202,6 +236,55 @@ export const siteData = {
     githubLabel: "Visit my GitHub",
     copyLabel: "Copy Email",
     copiedLabel: "Email Copied!",
+  },
+  certificates: {
+    label: "Certificates",
+    heading: "Learning and certifications",
+    viewButtonLabel: "View",
+    items: [
+      {
+        title: "Python Developer Certification",
+        issuer: "freeCodeCamp",
+        year: "2026",
+        link: "https://freecodecamp.org/certification/fcc-3e09f74e-b5c4-4575-a15c-76a346e4c355/python-v9",
+      },
+      {
+        title: "Digital Marketing Certified",
+        issuer: "HubSpot Academy",
+        year: "2026",
+        link: "/certificates/hubspot.png",
+      },
+      {
+        title: "AI For Everyone: Complete Guide",
+        issuer: "The iScale",
+        year: "2026",
+        link: "/certificates/iscale-ai-guide.png",
+      },
+      {
+        title: "30-Day AI Cohort Program",
+        issuer: "The iScale",
+        year: "2026",
+        link: "/certificates/iscale-cohort.png",
+      },
+      {
+        title: "Yuva AI for All",
+        issuer: "Nasscom FutureSkills Prime",
+        year: "2026",
+        link: "/certificates/yuva-ai.png",
+      },
+      {
+        title: "Claude 101",
+        issuer: "Anthropic",
+        year: "2026",
+        link: "/certificates/claude-101.png",
+      },
+      {
+        title: "AI Fluency: Framework & Foundations",
+        issuer: "Anthropic",
+        year: "2026",
+        link: "/certificates/ai-fluency.png",
+      },
+    ],
   },
 
   // 6. FOOTER

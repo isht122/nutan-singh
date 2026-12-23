@@ -1,8 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // Keeps image handling simple if you add local images later
+  // Keeps image handling crisp and simple (qualities listed for Next.js 16 compatibility)
   images: {
     unoptimized: true,
+    qualities: [75, 90],
   },
 };
 
