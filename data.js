@@ -68,7 +68,7 @@ export const siteData = {
         detail: "Clarity, patience, and user-first thinking",
       },
       {
-        value: "8s+",
+        value: "6+",
         label: "Web Apps Built",
         detail: "Practical tools designed for real people",
       },
