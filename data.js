@@ -201,8 +201,9 @@ export const siteData = {
           "An automated test workflow: answers come in through Google Forms, are graded in Google Sheets, and Zapier triggers a certificate for eligible participants.",
         tags: ["Google Forms", "Google Sheets", "Zapier"],
         icon: "notebook",
-        preview: "/previews/testing-pipeline.png",
-        accent: "from-teal-500/20 via-purple-400/15 to-fuchsia-500/20 dark:from-teal-500/25 dark:via-purple-400/10 dark:to-fuchsia-500/20",
+        preview: "/preview/testing-pipeline.png",
+        previewPosition: "center",
+        accent: "banner-teal-orchid-3",
         iconColor: "text-teal-600 dark:text-teal-300",
       },
       {
@@ -211,8 +212,9 @@ export const siteData = {
           "An n8n workflow that answers customer questions for Renuka's Art Collection by matching them against a business knowledge base.",
         tags: ["n8n", "AI", "Knowledge Base"],
         icon: "notebook",
-        preview: "/previews/ai-support-workflow.png",
-        accent: "from-purple-500/20 via-teal-400/15 to-cyan-500/20 dark:from-purple-500/25 dark:via-teal-400/10 dark:to-cyan-500/20",
+        preview: "/preview/customer-care-agent.png",
+        previewPosition: "center",
+        accent: "banner-teal-orchid-5",
         iconColor: "text-purple-600 dark:text-purple-300",
       },
 

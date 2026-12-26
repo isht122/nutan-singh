@@ -14,7 +14,8 @@ import { Icon } from "./Icons";
 function ProjectBanner({ project }) {
   const [imageFailed, setImageFailed] = useState(false);
   const showPreview = Boolean(project.preview) && !imageFailed;
-  const isPhonePreview = project.title === "Step Counter";
+  const showCenteredPreview =
+    project.title === "Step Counter" || project.previewPosition === "center";
 
   return (
     <div
@@ -30,7 +31,7 @@ function ProjectBanner({ project }) {
           loading="lazy"
           onError={() => setImageFailed(true)}
           className={
-            isPhonePreview
+            showCenteredPreview
               ? "object-contain object-center p-2"
               : "object-cover object-left-top"
           }
