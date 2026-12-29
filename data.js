@@ -223,7 +223,7 @@ export const siteData = {
           "An n8n workflow that publishes scheduled posts to Instagram using the Meta API. It picks the next pending video or image and caption from a data table, posts it and marks it as posted.",
         tags: ["n8n", "Automation", "Instagram API"],
         icon: "notebook",
-        preview: "/preview/instagram-automation.png",
+        preview: "/preview/instagram--automation.png",
         previewPosition: "center",
         accent: "banner-teal-orchid-7",
         iconColor: "text-purple-600 dark:text-purple-300",
